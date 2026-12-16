@@ -1,0 +1,53 @@
+
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 20px;
+}
+
+/* Header and footer */
+header, footer {
+    text-align: center;
+    padding: 15px;
+}
+
+/* Section styling */
+section {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid lightgray;
+}
+
+/* Section headings */
+h2 {
+    color: navy;
+}
+
+/* Paragraph spacing */
+p {
+    margin: 10px 0;
+}
+
+/* User profile container */
+#user-profiles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Individual user profiles */
+.profile-card {
+    border: 1px solid lightgray;
+    padding: 15px;
+    width: 200px;
+    text-align: center;
+}
+
+/* Profile images */
+.profile-card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
